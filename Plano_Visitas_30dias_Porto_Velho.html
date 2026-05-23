@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plano de Visitas 30 Dias - Porto Velho por Bairro</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#eceae3;color:#2b2b2b;line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 18px 60px}
+header.top{background:linear-gradient(135deg,#1f7a8c,#2b4570);color:#fff;border-radius:14px;padding:30px 28px;margin-bottom:22px}
+header.top h1{font-size:25px;margin-bottom:6px}
+header.top p{opacity:.92;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:24px}
+.card{background:#fff;border-radius:11px;padding:16px;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+.card .v{font-size:24px;font-weight:700;color:#1f7a8c}
+.card .l{font-size:12px;color:#666;margin-top:3px}
+.card.eco .v{color:#3a7d44}
+h2{font-size:18px;margin:30px 0 12px;color:#2b4570;border-bottom:2px solid #d6d2c6;padding-bottom:6px}
+.panel{background:#fff;border-radius:12px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.panel p{font-size:14px;margin-bottom:9px}
+.legenda{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin-top:14px}
+.leg{display:flex;gap:8px;align-items:center;font-size:13px}
+.leg .dot{width:26px;height:26px;border-radius:6px;flex:none;color:#fff;font-weight:700;
+ display:flex;align-items:center;justify-content:center;font-size:13px}
+.setor{margin-bottom:18px}
+.setor-head{background:#fff;border-left:6px solid;border-radius:9px;padding:14px 16px;
+ display:flex;gap:14px;align-items:center;margin-bottom:8px}
+.setor-tag{color:#fff;font-weight:700;padding:6px 10px;border-radius:6px;font-size:13px;flex:none}
+.setor-head h3{font-size:15px;color:#2b2b2b}
+.bairros{font-size:12px;color:#777;margin-top:2px}
+.setor-stat{margin-left:auto;text-align:right;font-size:12px;font-weight:600;color:#555;flex:none}
+details.dia{background:#fff;border-radius:9px;margin-bottom:6px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+details.dia summary{cursor:pointer;padding:12px 14px;display:flex;gap:10px;align-items:center;
+ flex-wrap:wrap;list-style:none}
+details.dia summary::-webkit-details-marker{display:none}
+.dia-n{color:#fff;font-weight:700;padding:4px 9px;border-radius:5px;font-size:12px}
+.dia-data{font-weight:600;font-size:13px}
+.dia-info{margin-left:auto;font-size:12px;color:#666}
+.dia-body{padding:0 14px 14px}
+.rota{background:#f4f1ea;border-radius:7px;padding:9px 11px;font-size:12.5px;margin-bottom:10px}
+.rota-step{display:inline-block;background:#fff;border:1px solid #d8d4c8;border-radius:5px;
+ padding:2px 7px;margin:2px 3px;font-size:12px}
+table.tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+table.tbl th{background:#2b4570;color:#fff;padding:6px 8px;text-align:left;font-size:11.5px}
+table.tbl td{padding:5px 8px;border-bottom:1px solid #eee}
+table.tbl tr:nth-child(even){background:#faf9f5}
+.num{text-align:center;color:#555}
+.chk{text-align:center;font-size:15px;color:#999}
+.badge{padding:2px 7px;border-radius:10px;font-size:10.5px;font-weight:600;white-space:nowrap}
+.st-ab{background:#d8f0d8;color:#2a6b2a}
+.st-fe{background:#f0dada;color:#9b3030}
+.st-ou{background:#e5e0d0;color:#6b5a2a}
+table.cst{width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;border-radius:9px;overflow:hidden}
+table.cst th{background:#1f7a8c;color:#fff;padding:8px;font-size:11.5px}
+table.cst td{padding:5px 8px;border-bottom:1px solid #eee;text-align:center}
+table.cst tr:nth-child(even){background:#faf9f5}
+.obs{font-size:13px}
+.obs li{margin:6px 0 6px 18px}
+footer{text-align:center;font-size:11px;color:#999;margin-top:34px}
+.mapwrap{background:#fff;border-radius:12px;padding:14px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+</style></head><body><div class="wrap">
+
+<header class="top">
+<h1>Plano de Visitas - 30 Dias por Bairro</h1>
+<p>Clinicas de Porto Velho / RO &middot; Rotas organizadas por zona com menor custo de combustivel</p>
+<p style="margin-top:8px;font-size:13px">Periodo: 20/05/2026 a 18/06/2026 &middot; Base de partida: Condominio Torres de Italia, Rua Surubim 4714, bairro Lagoa</p>
+</header>
+
+<div class="cards">
+<div class="card"><div class="v">217</div><div class="l">Estabelecimentos</div></div>
+<div class="card"><div class="v">102</div><div class="l">Ruas / Avenidas</div></div>
+<div class="card"><div class="v">6</div><div class="l">Zonas / Setores</div></div>
+<div class="card"><div class="v">30</div><div class="l">Dias de visita</div></div>
+<div class="card"><div class="v">1428 km</div><div class="l">Distancia total estimada</div></div>
+<div class="card"><div class="v">R$ 885</div><div class="l">Combustivel total estimado</div></div>
+<div class="card eco"><div class="v">-30%</div><div class="l">Economia vs. plano alfabetico</div></div>
+</div>
+
+<h2>Mapa das zonas de Porto Velho</h2>
+<div class="mapwrap">
+<svg viewBox="0 0 820 560" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><defs><marker id="ar" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#c0573b"/></marker></defs><rect x="0" y="0" width="820" height="560" fill="#f4f1ea"/><path d="M0,40 Q160,90 250,60 Q360,30 470,80 L470,0 L0,0 Z" fill="#a9c9d6" opacity="0.7"/><text x="120" y="35" font-size="13" fill="#4a7a8c" font-style="italic">Rio Madeira</text><line x1="605" y1="255" x2="660" y2="115" stroke="#c0573b" stroke-width="2.5" stroke-dasharray="7,5" marker-end="url(#ar)" opacity="0.75"/><line x1="660" y1="115" x2="430" y2="445" stroke="#c0573b" stroke-width="2.5" stroke-dasharray="7,5" marker-end="url(#ar)" opacity="0.75"/><line x1="430" y1="445" x2="440" y2="285" stroke="#c0573b" stroke-width="2.5" stroke-dasharray="7,5" marker-end="url(#ar)" opacity="0.75"/><line x1="440" y1="285" x2="285" y2="225" stroke="#c0573b" stroke-width="2.5" stroke-dasharray="7,5" marker-end="url(#ar)" opacity="0.75"/><line x1="285" y1="225" x2="135" y2="120" stroke="#c0573b" stroke-width="2.5" stroke-dasharray="7,5" marker-end="url(#ar)" opacity="0.75"/><circle cx="605" cy="255" r="50" fill="#1f7a8c" opacity="0.92"/><text x="605" y="247" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">D</text><text x="605" y="268" font-size="12" fill="#fff" text-anchor="middle">18 clinicas</text><text x="605" y="283" font-size="11" fill="#fff" text-anchor="middle" opacity="0.85">3 dias</text><circle cx="660" cy="115" r="46" fill="#3a7d44" opacity="0.92"/><text x="660" y="107" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">E</text><text x="660" y="128" font-size="12" fill="#fff" text-anchor="middle">18 clinicas</text><text x="660" y="143" font-size="11" fill="#fff" text-anchor="middle" opacity="0.85">3 dias</text><circle cx="430" cy="445" r="54" fill="#bb6b00" opacity="0.92"/><text x="430" y="437" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">F</text><text x="430" y="458" font-size="12" fill="#fff" text-anchor="middle">25 clinicas</text><text x="430" y="473" font-size="11" fill="#fff" text-anchor="middle" opacity="0.85">4 dias</text><circle cx="440" cy="285" r="52" fill="#8c5a9e" opacity="0.92"/><text x="440" y="277" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">C</text><text x="440" y="298" font-size="12" fill="#fff" text-anchor="middle">41 clinicas</text><text x="440" y="313" font-size="11" fill="#fff" text-anchor="middle" opacity="0.85">5 dias</text><circle cx="285" cy="225" r="56" fill="#b5384d" opacity="0.92"/><text x="285" y="217" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">B</text><text x="285" y="238" font-size="12" fill="#fff" text-anchor="middle">45 clinicas</text><text x="285" y="253" font-size="11" fill="#fff" text-anchor="middle" opacity="0.85">6 dias</text><circle cx="135" cy="120" r="62" fill="#2b4570" opacity="0.92"/><text x="135" y="112" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">A</text><text x="135" y="133" font-size="12" fill="#fff" text-anchor="middle">60 clinicas</text><text x="135" y="148" font-size="11" fill="#fff" text-anchor="middle" opacity="0.85">8 dias</text><text x="605" y="195" font-size="13" font-weight="700" fill="#1f7a8c" text-anchor="middle">BASE - Cond. Torres de Italia</text></svg>
+<div class="legenda">
+<div class="leg"><span class="dot" style="background:#1f7a8c">D</span><span>Zona Leste - Lagoa / Rio Madeira (BASE)</span></div><div class="leg"><span class="dot" style="background:#3a7d44">E</span><span>Zona Leste - Jorge Teixeira / Costa e Silva / Eldorado</span></div><div class="leg"><span class="dot" style="background:#bb6b00">F</span><span>Zona Sul - Jatuarana / Caladinho</span></div><div class="leg"><span class="dot" style="background:#8c5a9e">C</span><span>Centro-Leste - Sao Joao Bosco / Embratel</span></div><div class="leg"><span class="dot" style="background:#b5384d">B</span><span>Centro-Sul - Sao Cristovao / Olaria / Liberdade</span></div><div class="leg"><span class="dot" style="background:#2b4570">A</span><span>Centro Historico / Caiari</span></div><div class="leg"><span class="dot" style="background:#777777">X</span><span>Enderecos a confirmar (visita avulsa)</span></div>
+</div>
+<p style="font-size:11.5px;color:#888;margin-top:10px">Esquema ilustrativo das zonas (nao e mapa em escala). A linha tracejada mostra o circuito: o plano comeca no Setor D (base, bairro Lagoa) e segue pelas zonas vizinhas ate o Centro, reduzindo deslocamentos.</p>
+</div>
+
+<h2>Como o plano foi montado</h2>
+<div class="panel">
+<p>O plano original estava organizado em <b>ordem alfabetica de rua</b>. Isso fazia voce, num mesmo dia, ir a ruas que ficam em pontas opostas da cidade (ex.: Av. Amazonas e Av. Campos Sales no mesmo dia), gastando combustivel a toa.</p>
+<p>Aqui as 102 ruas foram agrupadas em <b>6 zonas geograficas</b> de Porto Velho. Cada dia de visita fica <b>dentro de uma unica zona</b>, e os dias seguem um circuito que parte da sua base na Lagoa, percorre as zonas vizinhas e termina no Centro - a regiao mais distante.</p>
+<p>Dentro de cada dia, as clinicas sao visitadas <b>rua por rua, em sequencia</b>, e dentro da rua pela ordem dos numeros - evitando ir e voltar na mesma via.</p>
+<p style="color:#3a7d44;font-weight:600">Resultado estimado: de R$ 1270.13 (plano alfabetico) para R$ 885.15 - economia de cerca de R$ 384.98 em 30 dias.</p>
+</div>
+
+<h2>Cronograma dos 30 dias</h2>
+<p style="font-size:12.5px;color:#777;margin-bottom:10px">Clique em cada dia para ver as clinicas e a rota. Marque o quadrado &#9744; conforme visitar.</p>
+<section class="setor">
+<div class="setor-head" style="border-color:#1f7a8c">
+<span class="setor-tag" style="background:#1f7a8c">SETOR D</span>
+<div><h3>Zona Leste - Lagoa / Rio Madeira (BASE)</h3>
+<p class="bairros">Bairros: Lagoa, Rio Madeira, Nova Esperanca, Industrial, Flodoaldo Pontes Pinto</p></div>
+<span class="setor-stat">18 clinicas<br>3 dias</span></div>
+<details class="dia">
+<summary><span class="dia-n" style="background:#1f7a8c">DIA 1</span>
+<span class="dia-data">Qua 20/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 2 ruas &middot; 19.8 km &middot; R$ 12.28</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Prefeito Chiquuilito Erse</span> &rarr; <span class="rota-step">2. Av. Rio Madeira</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Prefeito Chiquuilito Erse</td><td>Botocenter Shopping Porto Velho: Clinica de Estética, Po...</td><td class="num">3288</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio Madeira</td><td>Ceaclin Exames</td><td class="num">1273</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio Madeira</td><td>INSTITUTO DO APARELHO DIGESTIVO DE RONDÔNIA</td><td class="num">1618</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio Madeira</td><td>DEPILE-SE - Clínica de Estética - Depilação a Cera, Limpeza...</td><td class="num">2680</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio Madeira</td><td>Clínica Mais Saúde</td><td class="num">3263</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio Madeira</td><td>Clínica Médica Urbano Saúde</td><td class="num">3263</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#1f7a8c">DIA 2</span>
+<span class="dia-data">Qui 21/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 3 ruas &middot; 21.3 km &middot; R$ 13.21</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Rio Madeira</span> &rarr; <span class="rota-step">2. Av. Rio Madeira (Embratel)</span> &rarr; <span class="rota-step">3. Av. Rio de Janeiro</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Rio Madeira</td><td>Clínica Mais Saúde</td><td class="num">3288</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio Madeira</td><td>LaserClin</td><td class="num">3756</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio Madeira</td><td>Clínica de Psicologia - Fábrica de Competências</td><td class="num">3767</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio Madeira (Embratel)</td><td>Dr. Laser Porto Velho Embratel - Depilação a laser | Estética...</td><td class="num">3661</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio de Janeiro</td><td>Essencial Pelvic Dra Fernanda Souza</td><td class="num">4075</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rio de Janeiro</td><td>CLÍNICA MASF ODONTOLOGIA ESTÉTICA</td><td class="num">4150</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#1f7a8c">DIA 3</span>
+<span class="dia-data">Sex 22/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 4 ruas &middot; 22.8 km &middot; R$ 14.14</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. dos Imigrantes</span> &rarr; <span class="rota-step">2. R. Décima Avenida</span> &rarr; <span class="rota-step">3. R. dos Arquitetos</span> &rarr; <span class="rota-step">4. Rio de janeiro</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. dos Imigrantes</td><td>Espaço Clínico</td><td class="num">2581B</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. dos Imigrantes</td><td>PSICÓLOGA em Porto Velho - Andreza Oliveira</td><td class="num">3433</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. dos Imigrantes</td><td>Clínica Bem Viver - Psicologia Clínica e Hospitalar</td><td class="num">5727</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Décima Avenida</td><td>Psicomed Clínica Psicológica - Especialista Marina</td><td class="num">4122</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. dos Arquitetos</td><td>SPA Jardim America</td><td class="num">3764</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>Rio de janeiro</td><td>Clínica de estética e beleza Justenn Maison</td><td class="num">5228</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details></section><section class="setor">
+<div class="setor-head" style="border-color:#3a7d44">
+<span class="setor-tag" style="background:#3a7d44">SETOR E</span>
+<div><h3>Zona Leste - Jorge Teixeira / Costa e Silva / Eldorado</h3>
+<p class="bairros">Bairros: Costa e Silva, Agenor de Carvalho, Nova Porto Velho, Eldorado, Cidade Nova</p></div>
+<span class="setor-stat">18 clinicas<br>3 dias</span></div>
+<details class="dia">
+<summary><span class="dia-n" style="background:#3a7d44">DIA 4</span>
+<span class="dia-data">Sab 23/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 3 ruas &middot; 35.3 km &middot; R$ 21.89</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Gov. Jorge Teixeira</span> &rarr; <span class="rota-step">2. R. Anari</span> &rarr; <span class="rota-step">3. R. Angico</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Gov. Jorge Teixeira</td><td>UPA PET</td><td class="num">1819</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Gov. Jorge Teixeira</td><td>Prontodog Hospital Veterinário Pet Shop</td><td class="num">2021</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Gov. Jorge Teixeira</td><td>Dra Roseli Souza Harmonização Facial em Por...</td><td class="num">2551</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Anari</td><td>Psicóloga em Porto Velho - Leandra Chagas</td><td class="num">5548</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Anari</td><td>ESPAÇO DO SORRISO - Dra Júlia Machado</td><td class="num">5739</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Angico</td><td>Estética Physio Stetic</td><td class="num">5010</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#3a7d44">DIA 5</span>
+<span class="dia-data">Dom 24/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 6 ruas &middot; 39.8 km &middot; R$ 24.68</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Angico</span> &rarr; <span class="rota-step">2. R. Aroeira</span> &rarr; <span class="rota-step">3. R. Açaí</span> &rarr; <span class="rota-step">4. R. Ceres</span> &rarr; <span class="rota-step">5. R. Gerado Siqueira</span> &rarr; <span class="rota-step">6. R. Geraldo Siqueira</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Angico</td><td>Ultramed Clínica de Medicina Diagnóstica</td><td class="num">5040</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Aroeira</td><td>Clínica de Estética LiftSkin</td><td class="num">s/n</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Açaí</td><td>Marinho Odontologia - Clínica Odontológica</td><td class="num">6181</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Ceres</td><td>Mariée Salon Beauty</td><td class="num">2304</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Gerado Siqueira</td><td>Clinipet Popular</td><td class="num">3565</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Geraldo Siqueira</td><td>Mais Q Bonita</td><td class="num">2570</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#3a7d44">DIA 6</span>
+<span class="dia-data">Seg 25/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 6 ruas &middot; 39.8 km &middot; R$ 24.68</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Madalena Otero</span> &rarr; <span class="rota-step">2. R. Mandi</span> &rarr; <span class="rota-step">3. R. Murici</span> &rarr; <span class="rota-step">4. R. Sucupira</span> &rarr; <span class="rota-step">5. R. Vitória Régia</span> &rarr; <span class="rota-step">6. R. das Arás</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Madalena Otero</td><td>Beleza Exclusiva</td><td class="num">7424</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Mandi</td><td>Espaço Anderson de Paula</td><td class="num">29</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Murici</td><td>A Flor da Pele Massoterapia</td><td class="num">1491</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Sucupira</td><td>Espaçolaser</td><td class="num">4668</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Vitória Régia</td><td>Nutrient</td><td class="num">5457</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. das Arás</td><td>Hospital Veterinário - FIMCA</td><td class="num">241</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details></section><section class="setor">
+<div class="setor-head" style="border-color:#bb6b00">
+<span class="setor-tag" style="background:#bb6b00">SETOR F</span>
+<div><h3>Zona Sul - Jatuarana / Caladinho</h3>
+<p class="bairros">Bairros: Floresta, Caladinho, Cunia, Aponia, Cidade do Lobo, Esperanca da Comunidade</p></div>
+<span class="setor-stat">25 clinicas<br>4 dias</span></div>
+<details class="dia">
+<summary><span class="dia-n" style="background:#bb6b00">DIA 7</span>
+<span class="dia-data">Ter 26/05/2026</span>
+<span class="dia-info">7 clinicas &middot; 1 ruas &middot; 41.1 km &middot; R$ 25.48</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Jatuarana</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Jatuarana</td><td>COS Rede de Clínicas - Unidade Sul</td><td class="num">3766</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>Wal Studio Ritual Beleza</td><td class="num">3888</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>SOL SAÚDE</td><td class="num">4051</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>OrthoDontic</td><td class="num">4056</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>Alphaclin Laboratório e Diagnósticos Zona Sul</td><td class="num">4184</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>Bia cabelos e Estética</td><td class="num">4337</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>Vamos Sorrir - Porto Velho</td><td class="num">4443</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#bb6b00">DIA 8</span>
+<span class="dia-data">Qua 27/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 1 ruas &middot; 40.3 km &middot; R$ 24.99</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Jatuarana</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Jatuarana</td><td>CIOP - Clínicas Odontológicas - Avenida Jatuarana</td><td class="num">4485</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>Rident Clínicas Odontológicas</td><td class="num">4513</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>CLÍNICA TRÍADE: ODONTOLOGIA E SAÚDE MULTIPROFISSIONAL</td><td class="num">4709</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>Clínica Odontológica DNTBRAS Porto Velho</td><td class="num">4909A</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>Aptus Medicina e Segurança do Trabalho</td><td class="num">5316</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Jatuarana</td><td>Associação Zequinha Araujo Zona Sul</td><td class="num">5395</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#bb6b00">DIA 9</span>
+<span class="dia-data">Qui 28/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 4 ruas &middot; 44.8 km &middot; R$ 27.78</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. José Vieira Caúla</span> &rarr; <span class="rota-step">2. R. Abnatal Bentes de Lima</span> &rarr; <span class="rota-step">3. R. Jatuarana</span> &rarr; <span class="rota-step">4. R. Miguel Chakian</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. José Vieira Caúla</td><td>Personalize Estética</td><td class="num">3321</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. José Vieira Caúla</td><td>Centro Clínico Smile em Porto Velho</td><td class="num">4032</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. José Vieira Caúla</td><td>Luz Dente Clínica Odontológica</td><td class="num">4211</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Abnatal Bentes de Lima</td><td>Centro Terapêutico Cantinho Da Massagem</td><td class="num">769</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Jatuarana</td><td>Consultório Dentário El Dourado</td><td class="num">4235</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Miguel Chakian</td><td>Espaço Tantra - CENTRO ESPECIALIZADO EM MASSAGE...</td><td class="num">1948</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#bb6b00">DIA 10</span>
+<span class="dia-data">Sex 29/05/2026</span>
+<span class="dia-info">6 clinicas &middot; 5 ruas &middot; 46.3 km &middot; R$ 28.71</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Militão Dias de Oliveira</span> &rarr; <span class="rota-step">2. R. Paulo Francis</span> &rarr; <span class="rota-step">3. R. Plácido de Castro</span> &rarr; <span class="rota-step">4. R. Rosalina Gomes</span> &rarr; <span class="rota-step">5. R. Três e Meio</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Militão Dias de Oliveira</td><td>Corpo e Mente Massoterapia</td><td class="num">83</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Paulo Francis</td><td>Espaço de Massoterapia Liz Porfírio | Massoterapia em P...</td><td class="num">1798</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Plácido de Castro</td><td>Stetíc Laser</td><td class="num">8232</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Plácido de Castro</td><td>Clínica Mais Saúde</td><td class="num">8411</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Rosalina Gomes</td><td>Espaço Integrar de Massoterapia e Terapia Emo...</td><td class="num">8902</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Três e Meio</td><td>Clínica Mais Saúde - Zona Sul</td><td class="num">2371</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details></section><section class="setor">
+<div class="setor-head" style="border-color:#8c5a9e">
+<span class="setor-tag" style="background:#8c5a9e">SETOR C</span>
+<div><h3>Centro-Leste - Sao Joao Bosco / Embratel</h3>
+<p class="bairros">Bairros: Sao Joao Bosco, Embratel, Mato Grosso, Tucumanzal</p></div>
+<span class="setor-stat">41 clinicas<br>5 dias</span></div>
+<details class="dia">
+<summary><span class="dia-n" style="background:#8c5a9e">DIA 11</span>
+<span class="dia-data">Sab 30/05/2026</span>
+<span class="dia-info">9 clinicas &middot; 2 ruas &middot; 40.2 km &middot; R$ 24.92</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Amazonas</span> &rarr; <span class="rota-step">2. Av. Calama</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Amazonas</td><td>Clínica Climed</td><td class="num">3558</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Amazonas</td><td>IB Oliveira Beleza da Pele</td><td class="num">4209</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Amazonas</td><td>Clínica Mais Saúde</td><td class="num">4287</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Hospital de Olhos Velloso</td><td class="num">1350</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>SOL OFTALMOLOGIA</td><td class="num">1362</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Cliniprev</td><td class="num">1750</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>CPT Oftalmologia</td><td class="num">1796</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Dentclin clínica odontológica</td><td class="num">2060</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Clínica UNA | Medicina e Odontologia</td><td class="num">2102</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#8c5a9e">DIA 12</span>
+<span class="dia-data">Dom 31/05/2026</span>
+<span class="dia-info">8 clinicas &middot; 1 ruas &middot; 37.9 km &middot; R$ 23.50</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Calama</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Calama</td><td>Alphaclin Diagnósticos</td><td class="num">2215</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Clínica Maria do Carmo</td><td class="num">2215</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Ceaclin Laboratórios</td><td class="num">2239</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Centro Especializado em Oftalmologia</td><td class="num">2264</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>CenterClin</td><td class="num">2508</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Incardio</td><td class="num">2508</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Labs Laboratório e Imagens</td><td class="num">2508</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Hospital Samar</td><td class="num">2585</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#8c5a9e">DIA 13</span>
+<span class="dia-data">Seg 01/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 2 ruas &middot; 39.4 km &middot; R$ 24.43</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Calama</span> &rarr; <span class="rota-step">2. R. América</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Calama</td><td>Quintão Pediatria</td><td class="num">3078</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Prev Clin</td><td class="num">3800</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>CLIOM - Clínica Odontológica Moderna</td><td class="num">4058</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Espaço Faciale - Harmonização Orofacial</td><td class="num">4229</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Corpus Laser</td><td class="num">5175</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>COS Rede de Clínicas - Unidade Norte</td><td class="num">5226</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Calama</td><td>Espaço Lírio Massoterapia</td><td class="num">5769</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. América</td><td>Michel Torres | Massagem Tailandesa e Massoterapia e...</td><td class="num">6262</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#8c5a9e">DIA 14</span>
+<span class="dia-data">Ter 02/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 6 ruas &middot; 45.4 km &middot; R$ 28.15</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. América Central</span> &rarr; <span class="rota-step">2. R. Brasília</span> &rarr; <span class="rota-step">3. R. Buenos Aires</span> &rarr; <span class="rota-step">4. R. Carlos Chagas</span> &rarr; <span class="rota-step">5. R. Nicarágua</span> &rarr; <span class="rota-step">6. R. Rev. Elias Fontes</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. América Central</td><td>Centro Médico Popular Porto Velho</td><td class="num">2384</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Brasília</td><td>Dra. Patricia Nogueira</td><td class="num">2525</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Brasília</td><td>uronorteportovelho</td><td class="num">2544</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Buenos Aires</td><td>Studio de Beleza Italo Santos</td><td class="num">1890</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Carlos Chagas</td><td>Lolita Centro De Estética Avançada</td><td class="num">1710</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Carlos Chagas</td><td>Dermavision Vet – Dermatologia e Oftalmologia...</td><td class="num">1720</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Nicarágua</td><td>Daiane Padilha Estética Avançada</td><td class="num">1929</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Rev. Elias Fontes</td><td>Humanus Psicologia</td><td class="num">1373</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#8c5a9e">DIA 15</span>
+<span class="dia-data">Qua 03/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 5 ruas &middot; 43.9 km &middot; R$ 27.22</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Rev. Elias Fontes</span> &rarr; <span class="rota-step">2. R. Tabajara</span> &rarr; <span class="rota-step">3. R. Venezuela</span> &rarr; <span class="rota-step">4. Rua Ecuador</span> &rarr; <span class="rota-step">5. Rua Venezuela</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Rev. Elias Fontes</td><td>STUDIO PAIVVA</td><td class="num">1735</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Tabajara</td><td>Gastro Burguer</td><td class="num">2823</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Venezuela</td><td>Psicóloga - Consultório de Psicologia Viviani Cecanho</td><td class="num">1310</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Venezuela</td><td>Eusa Psicoterapeuta - Seja sua Prioridade</td><td class="num">1742</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Venezuela</td><td>Clínica de Psicologia e Neuropsicologia ClinPsy</td><td class="num">1797</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Venezuela</td><td>Dra. Maria Ivanete de Oliveira Souza, Oftalmologista - Visi...</td><td class="num">2942</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Rua Ecuador</td><td>Clínica Veterinária Quatro Patas</td><td class="num">2211</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>Rua Venezuela</td><td>Depilação a Laser | Depilação a Laser próximo de mim | Depil...</td><td class="num">1519</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details></section><section class="setor">
+<div class="setor-head" style="border-color:#b5384d">
+<span class="setor-tag" style="background:#b5384d">SETOR B</span>
+<div><h3>Centro-Sul - Sao Cristovao / Olaria / Liberdade</h3>
+<p class="bairros">Bairros: Sao Cristovao, Olaria, Liberdade, Areal, Pedrinhas</p></div>
+<span class="setor-stat">45 clinicas<br>6 dias</span></div>
+<details class="dia">
+<summary><span class="dia-n" style="background:#b5384d">DIA 16</span>
+<span class="dia-data">Qui 04/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 1 ruas &middot; 49.9 km &middot; R$ 30.94</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Carlos Gomes</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Carlos Gomes</td><td>Clínica Porto Vita</td><td class="num">543/A</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Dr. Marco Guedes, Cirurgião geral</td><td class="num">767</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Clínica Porto Velho (Rosa)</td><td class="num">770</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>33 Doctor Porto Velho</td><td class="num">1214</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Clínica Dr. Rafael Bariani</td><td class="num">1385</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Cemet-centro Especializado Em Medicina do Trabalho</td><td class="num">1617</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Acalantte Laser</td><td class="num">1920b</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Hospital Madre Mazzarello</td><td class="num">2002</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#b5384d">DIA 17</span>
+<span class="dia-data">Sex 05/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 2 ruas &middot; 51.4 km &middot; R$ 31.87</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Carlos Gomes</span> &rarr; <span class="rota-step">2. Av. Pinheiro Machado</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Carlos Gomes</td><td>Clínica de Olhos Rondônia</td><td class="num">2092</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Clínica Centerplástica</td><td class="num">2119</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Procardíaco</td><td class="num">2433</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Odotonew</td><td class="num">2597</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Dr. Remberto J C Ponce</td><td class="num">2746</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Carlos Gomes</td><td>Clínica Medica Dr.Carlos Mamed</td><td class="num">s/n</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Pinheiro Machado</td><td>COT Clinica de Ortopedia e Traumatologia</td><td class="num">1110</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Pinheiro Machado</td><td>Florescer Saúde e Estética</td><td class="num">1961</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#b5384d">DIA 18</span>
+<span class="dia-data">Sab 06/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 7 ruas &middot; 58.9 km &middot; R$ 36.52</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Pinheiro Machado</span> &rarr; <span class="rota-step">2. Av. Pío XII</span> &rarr; <span class="rota-step">3. R. Ageror Martins de Carvalho</span> &rarr; <span class="rota-step">4. R. Alexandre Guimarães</span> &rarr; <span class="rota-step">5. R. Gov. Ari Marcos</span> &rarr; <span class="rota-step">6. R. Guanabara</span> &rarr; <span class="rota-step">7. R. Herbert de Azevedo</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Pinheiro Machado</td><td>CLÍNICA VIVA MULHER - Ginecologia e Obstetrícia</td><td class="num">4161</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Pío XII</td><td>Clínica Absoluta</td><td class="num">1833</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Ageror Martins de Carvalho</td><td>Espaço Masso Esthetic</td><td class="num">1256</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Alexandre Guimarães</td><td>Dra.Leticia Lelo / Dentista 24h em Porto Velho</td><td class="num">7579</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Alexandre Guimarães</td><td>Clínica Saúde da Família - Raio-x digital/consultas e exames</td><td class="num">8195</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Gov. Ari Marcos</td><td>Débora Gonzaga</td><td class="num">1702</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Guanabara</td><td>Massagista Kuroda</td><td class="num">1077</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Herbert de Azevedo</td><td>Medicina Ocular</td><td class="num">1268</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#b5384d">DIA 19</span>
+<span class="dia-data">Dom 07/06/2026</span>
+<span class="dia-info">7 clinicas &middot; 6 ruas &middot; 56.6 km &middot; R$ 35.09</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Herbert de Azevedo</span> &rarr; <span class="rota-step">2. R. João Goulart</span> &rarr; <span class="rota-step">3. R. Padre Chiquinho</span> &rarr; <span class="rota-step">4. R. Padre Pasquale Di Paolo</span> &rarr; <span class="rota-step">5. R. Pastor Eurico Alfredo Nelson</span> &rarr; <span class="rota-step">6. R. Rafael Vaz e Silva</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Herbert de Azevedo</td><td>Dra. Leticia Lopes Pediatra</td><td class="num">2681</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. João Goulart</td><td>Hospital das Clínicas</td><td class="num">2164</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Padre Chiquinho</td><td>Convenio Odontológico e Saúde em Porto Velho RO.</td><td class="num">2604</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Padre Chiquinho</td><td>DENTISTA 24 HORAS Porto-Velho - Dra. Sabrina Barros</td><td class="num">2785</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Padre Pasquale Di Paolo</td><td>Liberação miofascial massagem para aliviar dor</td><td class="num">153</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Pastor Eurico Alfredo Nelson</td><td>Salão Lu Hair Studio</td><td class="num">2056</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Rafael Vaz e Silva</td><td>Clínica Bello Corpo Estetica</td><td class="num">1420</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#b5384d">DIA 20</span>
+<span class="dia-data">Seg 08/06/2026</span>
+<span class="dia-info">7 clinicas &middot; 2 ruas &middot; 50.6 km &middot; R$ 31.37</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Rafael Vaz e Silva</span> &rarr; <span class="rota-step">2. R. Raimundo Cantuária</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Rafael Vaz e Silva</td><td>Dr. Hemanoel Ferro, Ortopedista - Traumatologista</td><td class="num">1663</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Rafael Vaz e Silva</td><td>Dr. Thiago Perondi Vergilio - Urologia e Cirurgia Geral</td><td class="num">1852</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Rafael Vaz e Silva</td><td>Clínica Crescer Mais</td><td class="num">2255</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Rafael Vaz e Silva</td><td>Clínica Popular Porto Velho</td><td class="num">2290</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Rafael Vaz e Silva</td><td>KS Psicologia e Saúde - Porto Velho RO</td><td class="num">3366</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Rafael Vaz e Silva</td><td>Clínica de Olhos Solino Prado - Cirurgias de catarata em Por...</td><td class="num">s/n</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Raimundo Cantuária</td><td>Clínica Veterinária Porto Velho</td><td class="num">2884</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#b5384d">DIA 21</span>
+<span class="dia-data">Ter 09/06/2026</span>
+<span class="dia-info">7 clinicas &middot; 3 ruas &middot; 52.1 km &middot; R$ 32.30</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Raimundo Cantuária</span> &rarr; <span class="rota-step">2. Rua João Goulart</span> &rarr; <span class="rota-step">3. Rua:João Goulart</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Raimundo Cantuária</td><td>Massoterapia e Estética Pvh/Ro - Michele Shockness</td><td class="num">3932</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Raimundo Cantuária</td><td>Equilibrio - Consultório de Psicologia</td><td class="num">4345</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Rua João Goulart</td><td>Espaçolaser</td><td class="num">2041</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Rua João Goulart</td><td>Psicóloga | Ana Maria Urdiales</td><td class="num">2924</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>Rua João Goulart</td><td>Salão Frizô</td><td class="num">3267</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Rua:João Goulart</td><td>Oftalmo Center</td><td class="num">2572</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Rua:João Goulart</td><td>Viselut Oftalmologia</td><td class="num">3653</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details></section><section class="setor">
+<div class="setor-head" style="border-color:#2b4570">
+<span class="setor-tag" style="background:#2b4570">SETOR A</span>
+<div><h3>Centro Historico / Caiari</h3>
+<p class="bairros">Bairros: Centro, Caiari, Arigolandia, Mocambo, Panair, N. Sra. das Gracas</p></div>
+<span class="setor-stat">60 clinicas<br>8 dias</span></div>
+<details class="dia">
+<summary><span class="dia-n" style="background:#2b4570">DIA 22</span>
+<span class="dia-data">Qua 10/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 6 ruas &middot; 65.4 km &middot; R$ 40.55</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Campos Sales</span> &rarr; <span class="rota-step">2. Av. Farquhar</span> &rarr; <span class="rota-step">3. Av. Guaporé</span> &rarr; <span class="rota-step">4. Av. Mamoré</span> &rarr; <span class="rota-step">5. Av. Rogerio Weber</span> &rarr; <span class="rota-step">6. Av. Sete de Setembro</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Campos Sales</td><td>Quintão Pediatria</td><td class="num">3078</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Farquhar</td><td>Sayanne Quirino Pediatra</td><td class="num">1651</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Guaporé</td><td>Centro de Medicina Tropical de Rondônia</td><td class="num">215</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Mamoré</td><td>Facilmed Porto Velho</td><td class="num">3666</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Rogerio Weber</td><td>Dr. Laser</td><td class="num">2633</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Sete de Setembro</td><td>COS Rede de Clínicas - Unidade Centro</td><td class="num">496</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Sete de Setembro</td><td>Consultório de oftalmologia Dra Hévila Rolim</td><td class="num">1912</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Sete de Setembro</td><td>SESI CLÍNICA PORTO VELHO</td><td class="num">2263</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#2b4570">DIA 23</span>
+<span class="dia-data">Qui 11/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 2 ruas &middot; 59.4 km &middot; R$ 36.83</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. Av. Sete de Setembro</span> &rarr; <span class="rota-step">2. R. Afonso Pena</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>Av. Sete de Setembro</td><td>Homenz Estética Masculina</td><td class="num">2290</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Sete de Setembro</td><td>Clínica de estética Anap</td><td class="num">4049</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Sete de Setembro</td><td>Vinicius Fernandes - Psicologia e Educação Integr...</td><td class="num">4168C</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>Av. Sete de Setembro</td><td>Dr. Ranieri Machado - especialista em coluna verte...</td><td class="num">s/n</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Afonso Pena</td><td>Dr. Danilo Takemura, Ginecologista</td><td class="num">76</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Afonso Pena</td><td>AmorSaúde Porto Velho</td><td class="num">313</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Afonso Pena</td><td>Gisele Cristina Rossi Spolaor, Ginecologista</td><td class="num">1581</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Afonso Pena</td><td>Ortopedia Dr Luiz Fernando</td><td class="num">1745</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#2b4570">DIA 24</span>
+<span class="dia-data">Sex 12/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 4 ruas &middot; 62.4 km &middot; R$ 38.69</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Alm. Barroso</span> &rarr; <span class="rota-step">2. R. Benjamin Constant</span> &rarr; <span class="rota-step">3. R. Dom Pedro II</span> &rarr; <span class="rota-step">4. R. Duque de Caxias</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Alm. Barroso</td><td>SVIM Instituto de Beleza - Unidade Almirante Barroso</td><td class="num">1951</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Benjamin Constant</td><td>Psicóloga Daniele Medeiros - Porto Velho RO</td><td class="num">380</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Dom Pedro II</td><td>Clínica Medica Dr.Carlos Mamed</td><td class="num">1707</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Dom Pedro II</td><td>Quintal Gastronômico</td><td class="num">78900</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Duque de Caxias</td><td>Dentista em Porto Velho | Dra. Lara Pontes</td><td class="num">1470</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Duque de Caxias</td><td>Spaço Dellas</td><td class="num">1787</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Duque de Caxias</td><td>Clínica Saúde e Vida - Porto Velho</td><td class="num">2229</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Duque de Caxias</td><td>Psicóloga Carlas Domiciano</td><td class="num">2700</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#2b4570">DIA 25</span>
+<span class="dia-data">Sab 13/06/2026</span>
+<span class="dia-info">8 clinicas &middot; 5 ruas &middot; 63.9 km &middot; R$ 39.62</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Eduardo Lima e Silva</span> &rarr; <span class="rota-step">2. R. Elias Gorayeb</span> &rarr; <span class="rota-step">3. R. Getúlio Vargas</span> &rarr; <span class="rota-step">4. R. Gônçalves Dias</span> &rarr; <span class="rota-step">5. R. Joaquim Nabuco</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Eduardo Lima e Silva</td><td>Salão Neirys | Unissex</td><td class="num">1405</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Elias Gorayeb</td><td>Hope clinica Estética</td><td class="num">1136</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Elias Gorayeb</td><td>Fabiana Rocha Centro De Estética</td><td class="num">2211</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Elias Gorayeb</td><td>Ivanildes Rodrigues - Psicólogo Clínico abordagem Comporta...</td><td class="num">3158</td><td><span class="badge st-ab">Aberto agora</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Getúlio Vargas</td><td>Arte na Pele Centro de Depilação</td><td class="num">2151</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Gônçalves Dias</td><td>Sorrifácil Porto Velho | Implantes Dentários, Próteses...</td><td class="num">56</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Gônçalves Dias</td><td>Clínica INOVA - Centro de Especialidades Médicas</td><td class="num">967</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Joaquim Nabuco</td><td>Dra. Sylvie Amado | Ginecologista - Obstetra</td><td class="num">604</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#2b4570">DIA 26</span>
+<span class="dia-data">Dom 14/06/2026</span>
+<span class="dia-info">7 clinicas &middot; 4 ruas &middot; 61.6 km &middot; R$ 38.19</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Joaquim Nabuco</span> &rarr; <span class="rota-step">2. R. José Bonifácio</span> &rarr; <span class="rota-step">3. R. José Camacho</span> &rarr; <span class="rota-step">4. R. José de Alencar</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Joaquim Nabuco</td><td>Clínica Bom Jesus</td><td class="num">2471</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Joaquim Nabuco</td><td>Quintão Pediatria</td><td class="num">3078</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Joaquim Nabuco</td><td>Dra. Nara Brito - Ginecologista</td><td class="num">3200</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. José Bonifácio</td><td>CR Centro de Retina</td><td class="num">663</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr><tr><td>R. José Bonifácio</td><td>Psicóloga Letícia Gabriela</td><td class="num">1159</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. José Camacho</td><td>Studio MARC</td><td class="num">2857</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. José de Alencar</td><td>Central da Saúde - Clinica Medica Popular</td><td class="num">3149</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#2b4570">DIA 27</span>
+<span class="dia-data">Seg 15/06/2026</span>
+<span class="dia-info">7 clinicas &middot; 2 ruas &middot; 58.6 km &middot; R$ 36.33</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Júlio de Castilho</span> &rarr; <span class="rota-step">2. R. Maj. Amarante</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Júlio de Castilho</td><td>Hospital Central</td><td class="num">149</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Júlio de Castilho</td><td>CDI Dr. Enoch</td><td class="num">604</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Júlio de Castilho</td><td>Lavitta Clínica</td><td class="num">846</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Júlio de Castilho</td><td>Dr. Waldir Fernandes Júnior Ortopedista Joelho/Pé e Tor...</td><td class="num">2573</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Júlio de Castilho</td><td>Clínica de Olhos Dr Pedro Froio Neto</td><td class="num">3200</td><td><span class="badge st-ab">Aberto</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Júlio de Castilho</td><td>Dr. Maurício Assunção - Ginecologista</td><td class="num">s/n</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Maj. Amarante</td><td>Atelié de Beleza Johnson</td><td class="num">737</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#2b4570">DIA 28</span>
+<span class="dia-data">Ter 16/06/2026</span>
+<span class="dia-info">7 clinicas &middot; 6 ruas &middot; 64.6 km &middot; R$ 40.05</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Mal. Deodoro</span> &rarr; <span class="rota-step">2. R. Marechal Deodoro</span> &rarr; <span class="rota-step">3. R. Nossa Sra. das Graças</span> &rarr; <span class="rota-step">4. R. Paulo Leal</span> &rarr; <span class="rota-step">5. R. Quintino Bocaiúva</span> &rarr; <span class="rota-step">6. R. Salgado Filho</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Mal. Deodoro</td><td>Hospital Prontocordis</td><td class="num">1947</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Marechal Deodoro</td><td>Dra. Camila Lessa Duran, Ginecologista e Obstetra</td><td class="num">1947</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Nossa Sra. das Graças</td><td>Clínica de Estética Rejuvenescer</td><td class="num">1725</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Paulo Leal</td><td>Dr Ibrahim Massuqueto</td><td class="num">1852</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Quintino Bocaiúva</td><td>Sculp Estética Avançada</td><td class="num">1740</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Quintino Bocaiúva</td><td>Ganesha Massagens - Massagem Tântrica em Porto...</td><td class="num">2660</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Salgado Filho</td><td>Dentista em Porto Velho | Dra. Kamila Dobre</td><td class="num">2205</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details><details class="dia">
+<summary><span class="dia-n" style="background:#2b4570">DIA 29</span>
+<span class="dia-data">Qua 17/06/2026</span>
+<span class="dia-info">7 clinicas &middot; 5 ruas &middot; 63.1 km &middot; R$ 39.12</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. R. Salgado Filho</span> &rarr; <span class="rota-step">2. R. Sen. Álvaro Maia</span> &rarr; <span class="rota-step">3. R. Tenreiro Aranha</span> &rarr; <span class="rota-step">4. R. Treze de Setembro</span> &rarr; <span class="rota-step">5. Rua Campos Sales</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>R. Salgado Filho</td><td>Dentista em Porto Velho | Dra. Débora Bessa Ribeiro | Facetas</td><td class="num">2686</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Sen. Álvaro Maia</td><td>Endogastro Clínica</td><td class="num">1563</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Sen. Álvaro Maia</td><td>Hospital 9 de Julho de Rondônia</td><td class="num">1600</td><td><span class="badge st-ab">Aberto 24h</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Tenreiro Aranha</td><td>Dra. Adriana Silva Assis</td><td class="num">2365</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Tenreiro Aranha</td><td>Medicalclin</td><td class="num">3216</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Treze de Setembro</td><td>Maísa Lima Depilação</td><td class="num">1363</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Rua Campos Sales</td><td>Dra. Pamela Peres - Pediatra</td><td class="num">3078</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details></section><section class="setor">
+<div class="setor-head" style="border-color:#777777">
+<span class="setor-tag" style="background:#777777">SETOR X</span>
+<div><h3>Enderecos a confirmar (visita avulsa)</h3>
+<p class="bairros">Bairros: Diversos - confirmar endereco antes da visita</p></div>
+<span class="setor-stat">10 clinicas<br>1 dias</span></div>
+<details class="dia">
+<summary><span class="dia-n" style="background:#777777">DIA 30</span>
+<span class="dia-data">Qui 18/06/2026</span>
+<span class="dia-info">10 clinicas &middot; 10 ruas &middot; 51.0 km &middot; R$ 31.62</span></summary>
+<div class="dia-body">
+<div class="rota"><b>Rota do dia:</b> BASE &rarr; <span class="rota-step">1. COF</span> &rarr; <span class="rota-step">2. Clínica Multiplik</span> &rarr; <span class="rota-step">3. Clínica Médica Dra. Andréia</span> &rarr; <span class="rota-step">4. Clínica Otimize</span> &rarr; <span class="rota-step">5. R. Consultor de oftalmologia</span> &rarr; <span class="rota-step">6. R. Teófilo Otoni</span> &rarr; <span class="rota-step">7. R. Vítor Ferreira Manaiba</span> &rarr; <span class="rota-step">8. Serenity Psicologia e Saúde</span> &rarr; <span class="rota-step">9. Star Laser Porto Velho</span> &rarr; <span class="rota-step">10. Zap (93, 9247.3510</span> &rarr; BASE</div>
+<table class="tbl"><thead><tr><th>Rua/Avenida</th><th>Estabelecimento</th><th>N&ordm;</th><th>Status</th><th>OK</th></tr></thead>
+<tbody><tr><td>COF</td><td>Dr. Eduardo Ditzel | Especialista em Ombro e Cot...</td><td class="num">1922</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Clínica Multiplik</td><td>Dra. Lívia Martins - Pediatra</td><td class="num">1651</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Clínica Médica Dra. Andréia</td><td>Clínica Médica Dra. Andréia</td><td class="num">s/n</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Clínica Otimize</td><td>Dra. Leticia Lopes Pediatra</td><td class="num">2681</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Consultor de oftalmologia</td><td>Consultorio de oftalmologia Dra Hévila Rolim</td><td class="num">1912</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Teófilo Otoni</td><td>Elle &amp; Ella Massoterapia</td><td class="num">s/n</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>R. Vítor Ferreira Manaiba</td><td>Espaço Ser - Serviços de Psicologia LTDA - Em Porto V...</td><td class="num">998</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Serenity Psicologia e Saúde</td><td>Serenity Psicologia e Saúde</td><td class="num">3158</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Star Laser Porto Velho</td><td>Star Laser Porto Velho</td><td class="num">2041</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr><tr><td>Zap (93, 9247.3510</td><td>Aisthetikė</td><td class="num">s/n</td><td><span class="badge st-fe">Fechado</span></td><td class="chk">&#9744;</td></tr></tbody></table>
+</div></details></section>
+
+<h2>Custo de combustivel por dia</h2>
+<table class="cst"><thead><tr><th>Dia</th><th>Data</th><th>Zona</th><th>Clinicas</th><th>Km estimado</th><th>Litros</th><th>Custo</th></tr></thead>
+<tbody><tr><td>Dia 1</td><td>20/05/2026</td><td>D</td><td>6</td><td>19.8</td><td>1.98</td><td>R$ 12.28</td></tr><tr><td>Dia 2</td><td>21/05/2026</td><td>D</td><td>6</td><td>21.3</td><td>2.13</td><td>R$ 13.21</td></tr><tr><td>Dia 3</td><td>22/05/2026</td><td>D</td><td>6</td><td>22.8</td><td>2.28</td><td>R$ 14.14</td></tr><tr><td>Dia 4</td><td>23/05/2026</td><td>E</td><td>6</td><td>35.3</td><td>3.53</td><td>R$ 21.89</td></tr><tr><td>Dia 5</td><td>24/05/2026</td><td>E</td><td>6</td><td>39.8</td><td>3.98</td><td>R$ 24.68</td></tr><tr><td>Dia 6</td><td>25/05/2026</td><td>E</td><td>6</td><td>39.8</td><td>3.98</td><td>R$ 24.68</td></tr><tr><td>Dia 7</td><td>26/05/2026</td><td>F</td><td>7</td><td>41.1</td><td>4.11</td><td>R$ 25.48</td></tr><tr><td>Dia 8</td><td>27/05/2026</td><td>F</td><td>6</td><td>40.3</td><td>4.03</td><td>R$ 24.99</td></tr><tr><td>Dia 9</td><td>28/05/2026</td><td>F</td><td>6</td><td>44.8</td><td>4.48</td><td>R$ 27.78</td></tr><tr><td>Dia 10</td><td>29/05/2026</td><td>F</td><td>6</td><td>46.3</td><td>4.63</td><td>R$ 28.71</td></tr><tr><td>Dia 11</td><td>30/05/2026</td><td>C</td><td>9</td><td>40.2</td><td>4.02</td><td>R$ 24.92</td></tr><tr><td>Dia 12</td><td>31/05/2026</td><td>C</td><td>8</td><td>37.9</td><td>3.79</td><td>R$ 23.50</td></tr><tr><td>Dia 13</td><td>01/06/2026</td><td>C</td><td>8</td><td>39.4</td><td>3.94</td><td>R$ 24.43</td></tr><tr><td>Dia 14</td><td>02/06/2026</td><td>C</td><td>8</td><td>45.4</td><td>4.54</td><td>R$ 28.15</td></tr><tr><td>Dia 15</td><td>03/06/2026</td><td>C</td><td>8</td><td>43.9</td><td>4.39</td><td>R$ 27.22</td></tr><tr><td>Dia 16</td><td>04/06/2026</td><td>B</td><td>8</td><td>49.9</td><td>4.99</td><td>R$ 30.94</td></tr><tr><td>Dia 17</td><td>05/06/2026</td><td>B</td><td>8</td><td>51.4</td><td>5.14</td><td>R$ 31.87</td></tr><tr><td>Dia 18</td><td>06/06/2026</td><td>B</td><td>8</td><td>58.9</td><td>5.89</td><td>R$ 36.52</td></tr><tr><td>Dia 19</td><td>07/06/2026</td><td>B</td><td>7</td><td>56.6</td><td>5.66</td><td>R$ 35.09</td></tr><tr><td>Dia 20</td><td>08/06/2026</td><td>B</td><td>7</td><td>50.6</td><td>5.06</td><td>R$ 31.37</td></tr><tr><td>Dia 21</td><td>09/06/2026</td><td>B</td><td>7</td><td>52.1</td><td>5.21</td><td>R$ 32.30</td></tr><tr><td>Dia 22</td><td>10/06/2026</td><td>A</td><td>8</td><td>65.4</td><td>6.54</td><td>R$ 40.55</td></tr><tr><td>Dia 23</td><td>11/06/2026</td><td>A</td><td>8</td><td>59.4</td><td>5.94</td><td>R$ 36.83</td></tr><tr><td>Dia 24</td><td>12/06/2026</td><td>A</td><td>8</td><td>62.4</td><td>6.24</td><td>R$ 38.69</td></tr><tr><td>Dia 25</td><td>13/06/2026</td><td>A</td><td>8</td><td>63.9</td><td>6.39</td><td>R$ 39.62</td></tr><tr><td>Dia 26</td><td>14/06/2026</td><td>A</td><td>7</td><td>61.6</td><td>6.16</td><td>R$ 38.19</td></tr><tr><td>Dia 27</td><td>15/06/2026</td><td>A</td><td>7</td><td>58.6</td><td>5.86</td><td>R$ 36.33</td></tr><tr><td>Dia 28</td><td>16/06/2026</td><td>A</td><td>7</td><td>64.6</td><td>6.46</td><td>R$ 40.05</td></tr><tr><td>Dia 29</td><td>17/06/2026</td><td>A</td><td>7</td><td>63.1</td><td>6.31</td><td>R$ 39.12</td></tr><tr><td>Dia 30</td><td>18/06/2026</td><td>X</td><td>10</td><td>51.0</td><td>5.1</td><td>R$ 31.62</td></tr>
+<tr style="font-weight:700;background:#dfe9ec"><td colspan="4">TOTAL - 30 DIAS</td><td>1427.6</td><td>142.8</td><td>R$ 885.15</td></tr>
+</tbody></table>
+
+<h2>Premissas e observacoes</h2>
+<div class="panel obs"><ul>
+<li><b>Consumo do veiculo:</b> 10 km por litro &middot; <b>Preco do combustivel:</b> R$ 6,20 por litro (estimativa padrao - ajuste conforme seu carro).</li>
+<li><b>Distancias estimadas:</b> calculadas a partir da posicao das zonas em relacao a sua base na Lagoa. Sao estimativas para planejamento, nao medicoes de GPS.</li>
+<li><b>Setor X (Dia 30):</b> reune 13 estabelecimentos cujo endereco na planilha original veio incompleto ou trocado (o nome veio na coluna da rua). Confirme o endereco antes de visitar.</li>
+<li><b>Custo total estimado:</b> R$ 885.15 em 30 dias - media de R$ 29.50 por dia / 47.6 km por dia.</li>
+<li><b>Dica:</b> ligue antes para as clinicas marcadas como "Fechado" para confirmar horario de atendimento e evitar viagem perdida.</li>
+<li>O plano cobre os 30 dias corridos de 20/05/2026 a 18/06/2026, cumprindo o prazo solicitado.</li>
+</ul></div>
+
+<footer>Plano gerado a partir de "plano visitas 30 dias.xlsx" &middot; Reorganizado por zona geografica de Porto Velho/RO</footer>
+</div></body></html>
